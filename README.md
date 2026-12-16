@@ -1,7 +1,7 @@
 # Liwa Harvest Link | رابط حصاد ليوا 🌴🍯
 **Tatweer Hackathon – Track 2: Community (Al Dhafra Region Challenge)**
 
-🚀 **Live Working MVP:** [https://netlify.app](https://netlify.app)  
+🚀 **Live Working MVP:*https://liwalink.netlify.app/  
 🔐 **Farmer Portal Demo PIN:** `1234` (accessible in the website footer)
 
 ---
